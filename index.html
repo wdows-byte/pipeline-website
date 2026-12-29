@@ -39,6 +39,16 @@ footer{padding:27px 0;color:#77808e;font-size:.8rem}.footer-inner{display:flex;j
 #process .step{position:relative;padding-top:26px}
 #process .step small{position:absolute;top:34px;left:50%;transform:translateX(-50%);display:block;width:max-content;text-align:center;margin:0;z-index:2}
 #process .step h3{margin-top:42px}
+
+/* Align each stage's number, title and description beneath its own point */
+#process .step{text-align:center;padding-left:12px;padding-right:12px}
+#process .step small{left:50%;transform:translateX(-50%);text-align:center}
+#process .step h3{text-align:center}
+#process .step p{max-width:240px;margin-left:auto;margin-right:auto;text-align:center}
+@media(max-width:760px){
+  #process .step{padding-left:6px;padding-right:6px}
+  #process .step p{max-width:100%;font-size:.78rem}
+}
 </style>
 </head>
 <body>
